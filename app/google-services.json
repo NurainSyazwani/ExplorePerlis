@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "675418364884",
+    "project_id": "exploreperlis",
+    "storage_bucket": "exploreperlis.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675418364884:android:8767fa4a5cd4a24baa5441",
+        "android_client_info": {
+          "package_name": "com.example.exploreperlis2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3hJY7FP5Anmw5pi9q6iRdW1K_Kp5o5s0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
